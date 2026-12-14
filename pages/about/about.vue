@@ -60,6 +60,7 @@
 				</view>
 				<!-- #endif -->
 				<!-- #ifndef APP-ANDROID -->
+				<!-- #ifndef APP-HARMONY -->
 				<view class="footer-icon-wrap">
 					<view
 						class="android-icon"
@@ -81,6 +82,7 @@
 						<view class="qrcode-arrow"></view>
 					</view>
 				</view>
+				<!-- #endif -->
 				<!-- #endif -->
 				<!-- #ifndef H5 -->
 				<view class="footer-icon-wrap">

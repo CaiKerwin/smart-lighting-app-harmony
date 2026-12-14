@@ -313,7 +313,7 @@ export default {
 		this.getEnergyTrend();
 		// #endif
 	},
-	beforeDestroy() {
+	beforeUnmount() {
 		this.clearTimer();
 
 		// #ifdef H5

@@ -42,7 +42,7 @@
 			// 把当前语言标记为选中
 			this.syncSelectedLanguage();
 		},
-		beforeDestroy() {
+		beforeUnmount() {
 			clearTimeout(this.checkTimer);
 			clearTimeout(this.navigateTimer);
 		},
@@ -127,34 +127,34 @@
 }
 
 /* 覆盖 uni-indexed-list 内置的浅色样式，跟随应用白天/夜间主题 */
-.language-list ::v-deep .uni-indexed-list__title-wrapper {
+.language-list :deep(.uni-indexed-list__title-wrapper) {
 	background-color: var(--bg-page, #f8f8f8);
 }
 
-.language-list ::v-deep .uni-indexed-list__title {
+.language-list :deep(.uni-indexed-list__title) {
 	color: var(--text-tertiary, #888888);
 	font-size: 28rpx;
 	font-weight: 600;
 }
 
-.language-list ::v-deep .uni-indexed-list__list {
+.language-list :deep(.uni-indexed-list__list) {
 	background-color: var(--bg-card, #ffffff);
 }
 
-.language-list ::v-deep .uni-indexed-list__item-border {
+.language-list :deep(.uni-indexed-list__item-border) {
 	border-bottom-color: var(--border-color, #e5e5e5);
 }
 
-.language-list ::v-deep .uni-indexed-list__item-content {
+.language-list :deep(.uni-indexed-list__item-content) {
 	color: var(--text-primary, #333333);
 	font-size: 30rpx;
 }
 
-.language-list ::v-deep .uni-indexed-list__menu-text {
+.language-list :deep(.uni-indexed-list__menu-text) {
 	color: var(--text-tertiary, #888888);
 }
 
-.language-list ::v-deep .uni-indexed-list__menu-text--active {
+.language-list :deep(.uni-indexed-list__menu-text--active) {
 	color: #ffffff;
 	background-color: #3d80ff;
 }
@@ -163,15 +163,15 @@
 	单选视觉：未选中项的空心圆隐藏但保留占位，避免文字左右跳动；
 	仅当前语言显示勾选图标（更接近 Instagram 语言列表的选中态）
 */
-.language-list ::v-deep .uniui-circle {
+.language-list :deep(.uniui-circle) {
 	visibility: hidden;
 }
 
-.language-list ::v-deep .uniui-checkbox-filled {
+.language-list :deep(.uniui-checkbox-filled) {
 	color: #3d80ff !important;
 }
 
-.theme-dark .language-list ::v-deep .uniui-checkbox-filled {
+.theme-dark .language-list :deep(.uniui-checkbox-filled) {
 	color: #5a97ff !important;
 }
 </style>

@@ -12,8 +12,8 @@
 	></canvas>
 	<!-- #endif -->
 
-	<!-- App：在 renderjs 视图层使用 ECharts 绘制 -->
-	<!-- #ifdef APP-PLUS -->
+	<!-- App：在 renderjs 视图层使用 ECharts 绘制（鸿蒙 ArkWeb 同样支持 renderjs） -->
+	<!-- #ifdef APP-PLUS || APP-HARMONY -->
 	<view
 		:change:prop="chartRender.update"
 		:prop="option"
@@ -28,7 +28,8 @@ import { UniCanvas } from 'uniapp-echarts/components/uni-chart/uni-canvas.js'
 
 // 降低包体积
 // 只引入折线 / 柱状 / 饼图所需的精简构建
-const echarts = require('echarts/dist/echarts.simple.min.js')
+// Vue3 只支持 ES6 模块规范，不能再用 require（CommonJS）
+import * as echarts from 'echarts/dist/echarts.simple.min.js'
 
 // 小程序 canvas 场景关闭渐进渲染，避免 ECharts 创建额外的离屏画布
 echarts.registerPreprocessor((option) => {
@@ -80,7 +81,7 @@ export default {
 		})
 		// #endif
 	},
-	beforeDestroy() {
+	beforeUnmount() {
 		// #ifdef MP-WEIXIN
 		this.disposeChart()
 		// #endif
@@ -179,7 +180,7 @@ export default {
 }
 </script>
 
-<!-- #ifdef APP-PLUS -->
+<!-- #ifdef APP-PLUS || APP-HARMONY -->
 <script lang="renderjs" module="chartRender">
 import * as echarts from 'echarts'
 
@@ -195,7 +196,7 @@ export default {
 		})
 		window.addEventListener('resize', this.handleResize)
 	},
-	beforeDestroy() {
+	beforeUnmount() {
 		window.removeEventListener('resize', this.handleResize)
 		if (this.chart) {
 			this.chart.dispose()

@@ -2574,14 +2574,14 @@ export default {
 			const total = row.total || 1;
 			if (status !== 9) {
 				// 失败 / 超时：直接覆盖该行状态
-				this.$set(this.commandResults, rowIndex, Object.assign({}, row, { status: text, settled: settled + 1 }));
+				this.commandResults[rowIndex] = Object.assign({}, row, { status: text, settled: settled + 1 });
 				return;
 			}
 			// 成功：同一单灯多条指令全部成功后才显示「执行成功」
 			if (settled + 1 >= total) {
-				this.$set(this.commandResults, rowIndex, Object.assign({}, row, { status: text, settled: settled + 1 }));
+				this.commandResults[rowIndex] = Object.assign({}, row, { status: text, settled: settled + 1 });
 			} else {
-				this.$set(this.commandResults, rowIndex, Object.assign({}, row, { settled: settled + 1 }));
+				this.commandResults[rowIndex] = Object.assign({}, row, { settled: settled + 1 });
 			}
 		},
 		// 遥测推送：命中本页单灯 → 用新的 lastData 重新包装该行并局部刷新
@@ -2606,7 +2606,7 @@ export default {
 			if (lastData.time) merged.fireTime = lastData.time;
 			const wrapped = this.wrapLightItem(merged);
 			wrapped.selected = row.selected;
-			this.$set(this.listData, index, wrapped);
+			this.listData[index] = wrapped;
 		},
 		// 状态推送：isIsParam 为真且 isIsPole 为假时更新该行在线/亮灯/报警，并重新统计状态数量
 		handleLightStatePush(msg) {
@@ -2625,7 +2625,7 @@ export default {
 			if (source.alarm !== undefined && source.alarm !== null) merged.alarm = source.alarm;
 			const wrapped = this.wrapLightItem(merged);
 			wrapped.selected = row.selected;
-			this.$set(this.listData, index, wrapped);
+			this.listData[index] = wrapped;
 			// 状态分类数量重新统计
 			this.getLightCount();
 		}

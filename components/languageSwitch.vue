@@ -8,13 +8,14 @@
 
 <script>
 	import { getCurrentLanguage, getLanguageLabel, isSupportedLanguage } from '@/utils/locale';
+	import i18n from '@/locale/i18n';
 
 	export default {
 		name: 'LanguageSwitch',
 		computed: {
-			// 当前语言：读取 i18n.locale 建立响应式依赖，语言选择页切换后入口文案自动刷新
+			// 当前语言：读取 vue-i18n composition 模式的 locale ref，语言切换后入口文案自动刷新
 			currentLanguage() {
-				const locale = this.$i18n && this.$i18n.locale;
+				const locale = i18n.global.locale.value;
 				return isSupportedLanguage(locale) ? locale : getCurrentLanguage();
 			},
 			// 入口显示文案：语言自称（如「简体中文」），默认即为简体中文

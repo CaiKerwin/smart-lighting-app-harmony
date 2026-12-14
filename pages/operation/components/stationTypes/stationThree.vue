@@ -688,7 +688,7 @@ export default {
 			} else {
 				text = '执行失败';
 			}
-			this.$set(this.commandResults, rowIndex, Object.assign({}, row, {status: text}));
+			this.commandResults[rowIndex] = Object.assign({}, row, {status: text});
 		},
 		// 水浸数据推送：命中本页设备 → 更新卡片实时数据
 		handleWaterPush(msg) {
@@ -712,7 +712,7 @@ export default {
 				}
 			});
 			if (!changed) return;
-			this.$set(this.deviceList, index, merged);
+			this.deviceList[index] = merged;
 		},
 		// 本页列表中查找水浸设备下标
 		// 推送/回执中的 id 可能是设备 id，也可能是通信 id（code），两者都尝试匹配

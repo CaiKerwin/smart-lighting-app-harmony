@@ -5,7 +5,7 @@
  * 避免多处硬编码导致选项与顺序不一致
  * 当前语言通过 uni.setStorageSync('locale') 持久化（main.js 启动时调用getCurrentLanguage() 读取同一个 key），重启后自动恢复
  * 切换语言时同步三处，保证界面、uni 内置文案、下次启动都生效：
- *    - i18n.locale：VueI18n 实例语言，$t() 立即更新
+ *    - i18n.global.locale.value：vue-i18n 实例语言，$t() 立即更新
  *    - uni.setLocale()：同步 uni-app 内置组件（showActionSheet / showModal 等）文案
  *    - 本地存储：持久化，供下次启动读取
  *
@@ -80,16 +80,21 @@ export function getCurrentLanguage() {
 export function setLanguage(value) {
 	const next = isSupportedLanguage(value) ? value : DEFAULT_LANGUAGE
 
-	// 切换 VueI18n 实例语言，界面上的 $t() 文案立即刷新（实例为全局单例，见 locale/i18n.js）
+	// 切换 vue-i18n 实例语言，界面上的 $t() 文案立即刷新（实例为全局单例，见 locale/i18n.js）
 	try {
-		i18n.locale = next
+		// Vue3 / vue-i18n v9：composition 模式下 locale 是 ref，必须写 .value
+		i18n.global.locale.value = next
 	} catch (e) {
 		// i18n 未初始化时静默降级
 	}
 
 	// 同步 uni-app 内置文案与应用级语言状态（showActionSheet 取消按钮、showModal 确定/取消等）
 	try {
-		uni.setLocale(next)
+		const task = uni.setLocale(next)
+		// Vue3 下 API 可能返回 Promise，避免语言切换在个别平台产生未处理的拒绝
+		if (task && typeof task.catch === 'function') {
+			task.catch(() => {})
+		}
 	} catch (e) {
 		// 个别平台不支持时静默降级，不影响 $t() 文案切换
 	}

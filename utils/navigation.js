@@ -5,7 +5,8 @@
  * 保证「路线导航」在不同入口下表现一致：
  * - 小程序端（MP）：调用方用 openMiniMap 打开内置地图（见 mapSelectionPopup 在 MP 端不渲染）；
  * - H5 端：先同步打开空白窗口（规避浏览器对异步 window.open 的拦截），定位成功后跳网页版路线；
- * - App 端：定位成功后通过 plus.runtime.openURL 唤起对应地图客户端，未安装时提示。
+ * - Android/iOS：定位成功后通过 plus.runtime.openURL 唤起对应地图客户端，未安装时提示；
+ * - 鸿蒙：plus 不可用，改用 uni.openLocation 打开系统地图查看目的地。
  *
  * 坐标约定：终点/起点对外传入 GCJ-02（百度地图单独用 BD-09，见 destBd）。
  */
@@ -141,6 +142,26 @@ export function openMapUrl(urls) {
  * @param {Object} target - 同 buildMapUrls 的 target
  */
 export function navigateWithMap(mapName, target = {}) {
+	// #ifdef APP-HARMONY
+	// 鸿蒙端不支持 plus，且 openLocation 已支持（HBuilderX 4.25+）。
+	// 这里不依赖三方地图 App，直接用系统地图打开目的地，保证鸿蒙发布包可正常导航。
+	if (!isValidPoint(target.dest)) {
+		uni.showToast({ title: '未获取到目的地位置', icon: 'none' });
+		return;
+	}
+	uni.openLocation({
+		latitude: Number(target.dest.lat),
+		longitude: Number(target.dest.lng),
+		name: target.destName || FALLBACK_DEST_NAME,
+		address: '',
+		fail: (err) => {
+			uni.showToast({ title: '打开地图失败，请稍后重试', icon: 'none' });
+			console.error('打开地图失败', err);
+		}
+	});
+	return;
+	// #endif
+
 	// #ifdef H5
 	// 在点击事件的同步调用栈中预先打开空窗口，避免异步定位回调里的 window.open 被浏览器拦截
 	let navWindow = null;

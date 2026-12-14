@@ -1,9 +1,9 @@
 {
-	"name": "smart-lighting-app",
+	"name": "AMDM智慧照明",
 	"appid": "__UNI__F18D4DE",
 	"description": "智慧照明",
 	"versionName": "1.0.0",
-	"versionCode": "100",
+	"versionCode": 100,
 	"transformPx": false,
 	/* 5+App特有相关 */
 	"app-plus": {
@@ -55,6 +55,31 @@
 			"sdkConfigs": {}
 		}
 	},
+	/* 鸿蒙 Next 特有配置：HBuilderX 4.27+ 支持，且仅 Vue3 项目可编译到鸿蒙 */
+	"app-harmony": {
+		"distribute": {
+			/* 鸿蒙应用包名：必须与 AppGallery Connect 中创建的应用、发布证书完全一致 */
+			"bundleName": "com.amdm.smartlighting",
+			"icons": {
+				"foreground": "static/app-icon/foreground.png",
+				"background": "static/app-icon/background.png"
+			},
+			"splashScreens": {
+				"startWindowBackground": "#F8F8F8",
+				"startWindowIcon": "static/app-icon/start-icon.png"
+			},
+			"modules": {
+				"uni-map": {
+					"tencent": {
+						/* 鸿蒙端 map 组件 / getLocation / openLocation 只支持腾讯地图。
+						 * 发布前必须填入腾讯位置服务 WebService Key（域名白名单留空），
+						 * 否则地图页会显示鉴权失败、定位也可能不可用。 */
+						"key": ""
+					}
+				}
+			}
+		}
+	},
 	/* 快应用特有相关 */
 	"quickapp": {},
 	/* 小程序特有相关 */
@@ -94,7 +119,7 @@
 	"mp-toutiao": {
 		"usingComponents": true
 	},
-	"vueVersion": "2",
+	"vueVersion": "3",
 	"locale": "auto",
 	"h5": {
 		"router": {
@@ -112,18 +137,9 @@
 		},
 		"devServer": {
 			"https": false,
-			"port": 9999,
-			// 代理配置，解决前后端跨域问题（后端统一使用 www.amdm.top）
-			"proxy": {
-				"/api-cloud": {
-					"target": "https://www.amdm.top",
-					"changeOrigin": true,
-					"secure": false,
-					"pathRewrite": {
-						"^/api-cloud": "/api"
-					}
-				}
-			}
+			"port": 9999
+			// 注意：Vue3/Vite 的代理写法与 Vue2 的 webpack 不同（pathRewrite → rewrite），
+			// 且 rewrite 需要函数，无法写在 JSON 里；代理已迁移到项目根目录 vite.config.js。
 		},
 		"template": ""
 	},

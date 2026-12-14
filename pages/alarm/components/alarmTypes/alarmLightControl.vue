@@ -103,7 +103,7 @@ export default {
 
 /* 覆盖 uni-card 的默认内边距 */
 .custom-card {
-	::v-deep .uni-card__content {
+	:deep(.uni-card__content) {
 		padding: 24rpx 30rpx 20rpx 30rpx !important;
 	}
 }

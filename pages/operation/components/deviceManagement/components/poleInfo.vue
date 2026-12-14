@@ -135,7 +135,7 @@ export default {
 		// 地图选点结果回传（showAndEditLocation 页面确认后触发）
 		uni.$on(EVENT_LOCATION_RESULT, this.onLocationResult);
 	},
-	beforeDestroy() {
+	beforeUnmount() {
 		uni.$off(EVENT_LOCATION_RESULT, this.onLocationResult);
 	},
 	methods: {

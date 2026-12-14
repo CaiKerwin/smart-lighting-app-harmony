@@ -494,7 +494,7 @@ export default {
 		// 兼容组件初始即为显示状态的情况
 		if (this.visible) this.initForm();
 	},
-	beforeDestroy() {
+	beforeUnmount() {
 		uni.$off(EVENT_LOCATION_RESULT, this.onLocationResult);
 	},
 	methods: {

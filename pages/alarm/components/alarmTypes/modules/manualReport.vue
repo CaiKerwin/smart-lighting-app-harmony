@@ -367,7 +367,7 @@ export default {
 }
 
 /* ---- 单行输入框（灯杆编号 / 称呼 / 联系方式） ---- */
-.normal-input ::v-deep .uni-easyinput__content {
+.normal-input :deep(.uni-easyinput__content) {
 	min-height: 88rpx;
 	padding: 0 24rpx;
 	border-radius: 12rpx;
@@ -375,7 +375,7 @@ export default {
 	transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.normal-input ::v-deep .uni-easyinput__content-input {
+.normal-input :deep(.uni-easyinput__content-input) {
 	height: 84rpx;
 	/* 组件默认给 input 加了 10px 内边距，这里统一交给内容区 padding 控制 */
 	padding: 0 !important;
@@ -386,7 +386,7 @@ export default {
 }
 
 /* ---- 多行输入框（故障现象） ---- */
-.textarea-input ::v-deep .uni-easyinput__content {
+.textarea-input :deep(.uni-easyinput__content) {
 	min-height: 280rpx;
 	padding: 20rpx 24rpx;
 	align-items: flex-start;
@@ -395,7 +395,7 @@ export default {
 	transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.textarea-input ::v-deep .uni-easyinput__content-textarea {
+.textarea-input :deep(.uni-easyinput__content-textarea) {
 	width: 100%;
 	min-height: 240rpx;
 	margin: 0;
@@ -408,8 +408,8 @@ export default {
 }
 
 /* ---- 聚焦态：边框已由 primaryColor 高亮，再叠一层柔光强化“正在输入” ---- */
-.normal-input ::v-deep .uni-easyinput__content.is-focused,
-.textarea-input ::v-deep .uni-easyinput__content.is-focused {
+.normal-input :deep(.uni-easyinput__content.is-focused),
+.textarea-input :deep(.uni-easyinput__content.is-focused) {
 	box-shadow: 0 0 0 4rpx var(--input-focus-shadow, rgba(43, 139, 254, 0.14));
 }
 

@@ -221,13 +221,13 @@
 				this.checked = checked;
 			},
 			toggleChannel(channel) {
-				this.$set(this.checked, channel, !this.checked[channel]);
+				this.checked[channel] = !this.checked[channel];
 			},
 			onBrightInput(channel, value) {
-				this.$set(this.brights, channel, value);
+				this.brights[channel] = value;
 			},
 			onColorInput(channel, value) {
-				this.$set(this.colors, channel, value);
+				this.colors[channel] = value;
 			},
 			// 确认：向父组件抛出指令参数（携带 mode/action，父组件无需依赖弹窗状态）
 			confirm() {

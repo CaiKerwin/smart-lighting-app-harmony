@@ -304,7 +304,7 @@ export default {
 }
 
 /* 覆盖 uni-pagination 内部细节样式 */
-::v-deep .uni-pagination {
+:deep(.uni-pagination) {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -387,7 +387,7 @@ export default {
 
 
 /* 空状态文字 */
-::v-deep .uni-table-empty-text {
+:deep(.uni-table-empty-text) {
 	color: #bbb;
 	font-size: 28rpx;
 	padding: 60rpx 0;

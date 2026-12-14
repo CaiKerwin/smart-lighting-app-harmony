@@ -1,3 +1,9 @@
 unpackage/
 .DS_Store
 .hbuilderx/
+
+# 鸿蒙签名证书与本地签名配置，禁止提交
+harmony-configs/build-profile.json5
+harmony-configs/**/*.p12
+harmony-configs/**/*.cer
+harmony-configs/**/*.p7b

@@ -526,11 +526,11 @@ export default {
 			const days = this.getDaysInMonth(monthIndex);
 			const dayRange = Array.from({ length: days }, (_, i) => (i + 1) + '日');
 			// 更新
-			this.$set(this.monthDayRange, 1, dayRange);
+			this.monthDayRange[1] = dayRange;
 			// 如果当前选中的天数索引超出新范围，自动修正为最后一天
 			const currentDayIndex = this.monthDayIndex[1];
 			if (currentDayIndex >= days.length) {
-				this.$set(this.monthDayIndex, 1, days.length - 1);
+				this.monthDayIndex[1] = days.length - 1;
 			}
 		},
 
@@ -540,7 +540,7 @@ export default {
 		onColumnChange(e) {
 			const { column, value } = e.detail;
 			// 更新选中的列
-			this.$set(this.monthDayIndex, column, value);
+			this.monthDayIndex[column] = value;
 			if (column === 0) { // 只监听月份列变化
 				this.updateDaysForMonth(value);
 			}
@@ -591,7 +591,7 @@ export default {
 		setRowStatus(rowId, text) {
 			const row = this.rawList.find(item => Number(item.id) === rowId);
 			if (row) {
-				this.$set(row, 'status', text);
+				row.status = text;
 			}
 		},
 		// 处理websocket消息

@@ -147,7 +147,7 @@
 			<pole-search-picker
 				:options="poleOptions"
 				:value="form.polePick"
-				:visible.sync="polePickerVisible"
+				v-model:visible="polePickerVisible"
 				empty-search-text="未找到匹配的灯杆"
 				empty-text="暂无可选灯杆"
 				placeholder="搜索灯杆名称"
@@ -284,7 +284,7 @@ export default {
 	created() {
 		uni.$on(EVENT_LOCATION_RESULT, this.onLocationResult);
 	},
-	beforeDestroy() {
+	beforeUnmount() {
 		uni.$off(EVENT_LOCATION_RESULT, this.onLocationResult);
 	},
 	methods: {

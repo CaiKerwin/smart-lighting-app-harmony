@@ -1,6 +1,6 @@
 /**
  * WebSocket 管理器（基于全局事件）
- * 由于项目启用了 uni.promisify，connectSocket 返回 Promise，使用全局事件监听。
+ * connectSocket 使用回调方式发起，并通过 uni.onSocket* 全局事件接收连接状态。
  * 注意：全局事件只需注册一次，多次实例化需防止重复绑定。
  * 服务器固定要求，不发心跳连接会被断开/停止推送
  * 心跳：连接成功后每隔2秒发送一次心跳消息，发送10次心跳指令后改为每隔20秒发送一次
@@ -128,7 +128,7 @@ class WebSocketManager {
 		}
 		this.isConnecting = true;
 
-		// 使用回调方式调用 connectSocket，避免被 promisify 影响
+		// 使用回调方式调用 connectSocket，通过 onSocketOpen 等全局事件接收后续状态
 		uni.connectSocket({
 			url: this.url,
 			method: 'GET',

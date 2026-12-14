@@ -4,8 +4,71 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a80f2658-e6be-4b0d-8081-9d60fab86720" name="更改" comment="fix(stationSearchPopup): 修改搜索弹窗标题为“搜索站点”&#10;&#10;- 将弹窗标题由“搜索”改为“搜索站点”&#10;- 防止误操作提高用户界面清晰度">
-      <change beforePath="$PROJECT_DIR$/pages/gis/components/gisSearchPopup.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/gis/components/gisSearchPopup.vue" afterDir="false" />
+    <list default="true" id="a80f2658-e6be-4b0d-8081-9d60fab86720" name="更改" comment="fix(gisSearchPopup): 修正搜索弹窗文案与图标显示&#10;&#10;- 在搜索输入框添加搜索图标&#10;- 修改弹窗标题，配电柜改为配电箱，设备改为单灯设备&#10;- 修改输入框占位文本，配电柜改为配电箱，设备改为设备ID">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/App.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/echartsCanvas.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/echartsCanvas.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/languageSwitch.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/languageSwitch.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/locale/en-us.json" beforeDir="false" afterPath="$PROJECT_DIR$/locale/en.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/locale/i18n.js" beforeDir="false" afterPath="$PROJECT_DIR$/locale/i18n.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/locale/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/locale/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/CHANGELOG.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/vue-i18n/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/vue-i18n/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/decls/i18n.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/decls/module.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/dist/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/dist/vue-i18n.common.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/dist/vue-i18n.esm.browser.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/dist/vue-i18n.esm.browser.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/dist/vue-i18n.esm.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/dist/vue-i18n.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/dist/vue-i18n.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/vue-i18n/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/component.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/components/interpolation.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/components/number.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/directive.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/extend.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/format.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/install.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/mixin.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/path.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/src/util.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/types/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/vetur/attributes.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/vue-i18n/vetur/attributes.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/vue-i18n/vetur/tags.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/vue-i18n/vetur/tags.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/about/about.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/about/about.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/alarmExceptionRecord.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/alarmExceptionRecord.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/alarmLightControl.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/alarmLightControl.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/alarmOffline.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/alarmOffline.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/modules/manualReport.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/alarm/components/alarmTypes/modules/manualReport.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/index/index.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/index/index.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/language/language.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/language/language.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/deviceManagement/components/poleInfo.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/deviceManagement/components/poleInfo.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/deviceManagement/manageEmptyPole.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/deviceManagement/manageEmptyPole.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/deviceManagement/managePole.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/deviceManagement/managePole.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/groupControl.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/groupControl.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/popup/common/deviceDetailPopup.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/popup/common/deviceDetailPopup.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/popup/lightCommands/lightControlPopup.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/popup/lightCommands/lightControlPopup.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/popup/treeNode/components/stationFormPopup.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/popup/treeNode/components/stationFormPopup.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/smartControl/illuminanceDetail.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/smartControl/illuminanceDetail.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/smartControl/lightOnOffDetail.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/smartControl/lightOnOffDetail.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/stationTypes/stationThree.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/stationTypes/stationThree.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/operation/components/stationTypes/stationTwo.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/operation/components/stationTypes/stationTwo.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/workOrder/components/workOrderSearch.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/workOrder/components/workOrderSearch.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uni.promisify.adaptor.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/locale.js" beforeDir="false" afterPath="$PROJECT_DIR$/utils/locale.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/navigation.js" beforeDir="false" afterPath="$PROJECT_DIR$/utils/navigation.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/theme.js" beforeDir="false" afterPath="$PROJECT_DIR$/utils/theme.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/webSocket.js" beforeDir="false" afterPath="$PROJECT_DIR$/utils/webSocket.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,37 +118,39 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;javascript.nodejs.core.library.configured.version&quot;: &quot;22.23.2&quot;,
-    &quot;javascript.nodejs.core.library.typings.version&quot;: &quot;22.20.1&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/project-app/smart-lighting-app&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;qoder.settings.profile.models&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;D:\\WebStorm 2026.1.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;,
-    &quot;wxn.project&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.nodejs.core.library.configured.version": "22.23.2",
+    "javascript.nodejs.core.library.typings.version": "22.20.1",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "D:/project-app/smart-lighting-app",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "node",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "qoder.settings.profile.models",
+    "show.migrate.to.gradle.popup": "false",
+    "ts.external.directory.path": "D:\\WebStorm 2026.1.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true",
+    "wxn.project": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;vue.recent.templates&quot;: [
-      &quot;Vue Options API Component&quot;
+  "keyToStringList": {
+    "vue.recent.templates": [
+      "Vue Options API Component"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\龙华区城市管理和综合执法局项目\smart-lighting-app\static\home" />
@@ -174,15 +239,8 @@
       <workItem from="1794386313998" duration="1278000" />
       <workItem from="1794793811957" duration="75000" />
       <workItem from="1794795878014" duration="71000" />
-      <workItem from="1794798877686" duration="98000" />
-    </task>
-    <task id="LOCAL-00229" summary="feat(gis): 优化地图浮层及工具按钮样式和组件路径&#10;&#10;- 优化小程序端地图浮层逻辑，利用原生组件支持同层渲染提升性能&#10;- 将右下角工具按钮从cover-view替换为view，支持复杂样式及安全区适配&#10;- 调整工具按钮样式，增加阴影效果，防止被tabBar遮挡&#10;- 修改padding和图标高度，提升界面视觉效果&#10;- 组件PoleDetailPopup移动至主包components目录，解决分包引用问题&#10;- 更新PoleDetailPopup组件的引用路径，确保组件正确加载">
-      <option name="closed" value="true" />
-      <created>1789978850044</created>
-      <option name="number" value="00229" />
-      <option name="presentableId" value="LOCAL-00229" />
-      <option name="project" value="LOCAL" />
-      <updated>1789978850044</updated>
+      <workItem from="1794798877686" duration="126000" />
+      <workItem from="1797234887899" duration="1403000" />
     </task>
     <task id="LOCAL-00230" summary="docs(gis): 优化代码注释及接口文档格式&#10;&#10;- 统一和简化地图标注物注释内容，去除冗余文档引用编号&#10;- 删除图层数量同步函数中关于Android端一致性的备注&#10;- 精简线缆渲染函数的注释，去除额外文档章节号&#10;- 调整数据接口清单表格格式，增强可读性和信息完整性&#10;- 补充单灯显示列配置权限判断相关说明信息">
       <option name="closed" value="true" />
@@ -568,7 +626,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794798901986</updated>
     </task>
-    <option name="localTasksCounter" value="278" />
+    <task id="LOCAL-00278" summary="fix(gisSearchPopup): 修正搜索弹窗文案与图标显示&#10;&#10;- 在搜索输入框添加搜索图标&#10;- 修改弹窗标题，配电柜改为配电箱，设备改为单灯设备&#10;- 修改输入框占位文本，配电柜改为配电箱，设备改为设备ID">
+      <option name="closed" value="true" />
+      <created>1794798989099</created>
+      <option name="number" value="00278" />
+      <option name="presentableId" value="LOCAL-00278" />
+      <option name="project" value="LOCAL" />
+      <updated>1794798989099</updated>
+    </task>
+    <option name="localTasksCounter" value="279" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -598,7 +664,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="feat(timeTable): 新增照度日表展示与编辑功能&#10;&#10;- 实现照度日表查看组件，支持展示6个固定时段的照度、方式、&#10;  亮度及联动亮度信息，显示加载、错误和无数据状态&#10;- 新增完整的照度日表编辑页，包含时间表名称编辑、6个时段模式选择、&#10;  照度阈值及亮度参数输入等功能&#10;- 实现详细的表单校验逻辑，包括名称非空及长度限制，数值字段的正整数及范围校验&#10;- 提供与后端接口的交互支持，支持获取照度日表详情及保存修改&#10;- 设计页面结构及样式，确保多层次信息清晰布局，头部定高，主体滚动，底部操作按钮固定&#10;- 编辑页增设保存确认提示及保存进度反馈，保存成功后通知查看页刷新数据&#10;- 查看页新增跳转编辑页的悬浮按钮，提升用户操作便捷性&#10;- 处理接口返回的编码数据，支持base64解码及异常捕获，提升数据兼容性与稳定性" />
     <MESSAGE value="feat(timeTable): 新增115B准时日表名称展示徽章&#10;&#10;- 在时间表名称输入框右侧增加“115B准时日表”徽章提示&#10;- 优化注释，简化时钟模式时间递增说明&#10;- 修改保存时间表时缺少 ID 的提示信息，使提示更准确&#10;- 移除名称标签样式，调整名称输入区布局&#10;- 新增徽章样式，保证视觉效果统一和美观" />
     <MESSAGE value="feat(timeTable): 新增智联信通时间表编辑功能&#10;&#10;- 新增智联信通时间表编辑页面，实现时间表名称输入与校验&#10;- 支持动态增删动作，限制动作数量最多10个，且至少保留1个&#10;- 实现每个动作的周范围多选，默认全选&#10;- 支持多种动作时间方式选择，包括正常时间和日出日落前后偏移&#10;- 提供小时和分钟选择器，时间范围限制在0-23时和0-59分&#10;- 亮度输入支持0-100范围整数校验，实时反馈错误信息&#10;- 动作卡片支持错误状态高亮，并滚动定位至错误项&#10;- 集成获取和保存智联信通时间表详情接口，支持数据解析和错误处理&#10;- 页面布局包含头部、动作滚动区及底部保存取消按钮&#10;- 增加页面路由配置及导航栏标题为“编辑智联信通时间表”" />
     <MESSAGE value="feat(timeTable): 增加时间表名称输入与校验功能&#10;&#10;- 将时间表名称显示改为可输入框，支持实时输入和编辑&#10;- 新增名称校验逻辑，要求名称不能为空且长度不超过20字符&#10;- 输入时同步校验，错误时实时显示提示，校验通过立即清除提示&#10;- 保存操作前优先校验名称，校验失败时阻止提交并弹出错误提示&#10;- 调整名称输入框样式，添加错误状态的视觉反馈效果&#10;- 修正提交接口中的名称字段，确保发送去除空白的字符串" />
@@ -623,7 +688,8 @@
     <MESSAGE value="feat(smart-lighting-app): 进一步优化智慧照明app" />
     <MESSAGE value="feat(stationOne): 限制开关灯命令仅针对当前通道&#10;&#10;- 在单个通道卡片上的开关灯按钮事件中添加判断&#10;- 如果勾选了“向所有通道发送指令”，提示用户先取消勾选&#10;- 防止误操作将开关灯指令发送到所有通道&#10;- 提升操作安全性和用户体验" />
     <MESSAGE value="fix(stationSearchPopup): 修改搜索弹窗标题为“搜索站点”&#10;&#10;- 将弹窗标题由“搜索”改为“搜索站点”&#10;- 防止误操作提高用户界面清晰度" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix(stationSearchPopup): 修改搜索弹窗标题为“搜索站点”&#10;&#10;- 将弹窗标题由“搜索”改为“搜索站点”&#10;- 防止误操作提高用户界面清晰度" />
+    <MESSAGE value="fix(gisSearchPopup): 修正搜索弹窗文案与图标显示&#10;&#10;- 在搜索输入框添加搜索图标&#10;- 修改弹窗标题，配电柜改为配电箱，设备改为单灯设备&#10;- 修改输入框占位文本，配电柜改为配电箱，设备改为设备ID" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix(gisSearchPopup): 修正搜索弹窗文案与图标显示&#10;&#10;- 在搜索输入框添加搜索图标&#10;- 修改弹窗标题，配电柜改为配电箱，设备改为单灯设备&#10;- 修改输入框占位文本，配电柜改为配电箱，设备改为设备ID" />
     <option name="LAST_CHUNK_COMMIT_MESSAGE" value="feat(workOrder): 优化小程序微信端定位功能&#10;&#10;- 在 manifest.json 中新增需要授权的私密信息配置，规范定位权限说明&#10;- 修正地图打开及获取当前位置失败时日志打印，输出完整错误对象&#10;- 优化用户权限描述，明确定位信息用于导航到工单站点" />
     <option name="REARRANGE_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
@@ -632,13 +698,13 @@
     <option name="dataVersion" value="2" />
     <option name="generalBasePath" value="$PROJECT_DIR$" />
     <option name="manifestPath" value="$PROJECT_DIR$/manifest.json" />
-    <option name="manifestStamp" value="104846" />
+    <option name="manifestStamp" value="8818" />
     <option name="pagesPath" value="$PROJECT_DIR$/pages.json" />
     <option name="scanNum" value="1" />
     <option name="type" value="store" />
     <option name="uniapp" value="true" />
     <option name="uniappHx" value="true" />
-    <option name="vueVersion" value="2" />
+    <option name="vueVersion" value="3" />
     <option name="wxAppId" value="" />
   </component>
 </project>

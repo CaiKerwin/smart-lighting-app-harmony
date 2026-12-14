@@ -352,8 +352,8 @@ export default {
 		min-width: 200rpx;
 
 		/* 穿透修改 uni-datetime-picker 内部输入框样式 */
-		::v-deep .uni-date-picker__container,
-		::v-deep .uni-input-wrapper {
+		:deep(.uni-date-picker__container),
+		:deep(.uni-input-wrapper) {
 			background-color: var(--bg-accent, #eef5ff) !important;
 			border-radius: 8rpx !important;
 			border: 1px solid transparent !important;

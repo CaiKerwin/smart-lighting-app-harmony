@@ -316,8 +316,8 @@ export default {
 		setRowStatus(paramId, text, type) {
 			const row = this.tableData.find(item => Number(item.paramId) === paramId);
 			if (row) {
-				this.$set(row, 'status', text);
-				this.$set(row, 'statusType', type || 'normal');
+				row.status = text;
+				row.statusType = type || 'normal';
 			}
 		},
 		// 确保 websocket 已连接（连接断开后重新建立）

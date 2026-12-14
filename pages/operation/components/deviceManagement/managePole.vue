@@ -471,7 +471,7 @@ export default {
 	min-width: 0;
 
 	/* 穿透修改 uni-search-bar 内部样式：去掉组件自带边距，与右侧「搜索」按钮对齐 */
-	::v-deep .uni-searchbar {
+	:deep(.uni-searchbar) {
 		padding: 0;
 
 		.uni-searchbar__box {
@@ -610,7 +610,7 @@ export default {
 	transition: background-color 0.3s ease;
 
 	/* 分页器自带外边距，去掉后底栏更紧凑 */
-	::v-deep .work-order-pagination {
+	:deep(.work-order-pagination) {
 		margin: 0;
 		padding: 10rpx 0;
 	}

@@ -233,7 +233,7 @@ export default {
 	box-shadow: 0 2rpx 8rpx var(--bg-box-shadow, rgba(0, 0, 0, 0.05));
 
 	/* 穿透修改 uni-datetime-picker 内部样式 */
-	::v-deep .uni-datetime-picker {
+	:deep(.uni-datetime-picker) {
 		background-color: transparent;
 		border: none;
 
@@ -348,7 +348,7 @@ export default {
 	margin-top: auto;
 	padding-bottom: env(safe-area-inset-bottom);
 
-	::v-deep .work-order-pagination {
+	:deep(.work-order-pagination) {
 		margin: 0;
 	}
 }

@@ -2,7 +2,7 @@
  * 白天/夜间模式主题管理
  *
  * 实现思路（H5与小程序通用）：
- * 1. 用 Vue.observable 维护全局响应式主题状态，通过 main.js 中的全局 mixin
+ * 1. 用 Vue3 reactive 维护全局响应式主题状态，通过 main.js 中的全局 mixin
  *    向所有页面/组件注入 isDarkMode / themeClass / toggleMode，切换后所有界面自动刷新；
  * 2. App.vue 全局样式中定义了主题 CSS 变量（page 上为白天模式默认值，
  *    .theme-dark 类上为夜间模式覆盖值），页面根节点绑定 themeClass 即可整体换肤；
@@ -10,7 +10,7 @@
  * 4. 通过 uni.setBackgroundColor / uni.setNavigationBarColor / body 背景
  *    同步窗口与原生导航栏颜色，避免切换或翻页时露出白色底色。
  */
-import Vue from 'vue'
+import { reactive } from 'vue'
 
 // 主题存储 key
 const THEME_STORAGE_KEY = 'appTheme'
@@ -44,7 +44,7 @@ function readStoredMode() {
 }
 
 // 全局响应式主题状态：所有组件通过 computed 读取，切换后自动联动刷新
-export const themeState = Vue.observable({
+export const themeState = reactive({
 	mode: readStoredMode()
 })
 
@@ -63,11 +63,17 @@ export function applyTheme() {
 
 	// 原生导航栏（H5 / 微信小程序）
 	try {
-		uni.setNavigationBarColor({
+		const task = uni.setNavigationBarColor({
 			frontColor: conf.navFrontColor,
 			backgroundColor: conf.navBg,
-			animation: { duration: 300, timingFunc: 'easeIn' }
+			animation: { duration: 300, timingFunc: 'easeIn' },
+			// Vue3 下 uni API 可能返回 Promise；页面尚未创建时（如 App 启动阶段），
+			// H5 会以 "setNavigationBarColor:fail page not found" 拒绝，这里吞掉该预期失败。
+			fail: () => {}
 		})
+		if (task && typeof task.catch === 'function') {
+			task.catch(() => {})
+		}
 	} catch (e) {
 		// 个别平台不支持时静默降级，不影响主题切换
 	}
@@ -75,11 +81,15 @@ export function applyTheme() {
 	// #ifdef MP-WEIXIN
 	// 微信小程序窗口背景（防止页面边缘/下拉回弹露出浅色）
 	try {
-		uni.setBackgroundColor({
+		const task = uni.setBackgroundColor({
 			backgroundColor: conf.pageBg,
 			backgroundColorTop: conf.pageBg,
-			backgroundColorBottom: conf.pageBg
+			backgroundColorBottom: conf.pageBg,
+			fail: () => {}
 		})
+		if (task && typeof task.catch === 'function') {
+			task.catch(() => {})
+		}
 	} catch (e) {
 		// 静默降级
 	}

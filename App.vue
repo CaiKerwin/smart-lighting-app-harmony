@@ -1,11 +1,10 @@
 <script>
-	import { applyTheme } from './utils/theme.js'
-
 	export default {
 		onLaunch: function() {
 			console.log('App Launch')
-			// 恢复持久化的白天/夜间模式，并同步窗口/导航栏颜色
-			applyTheme()
+			// 主题状态在 utils/theme.js 模块加载时已从本地存储恢复；
+			// 导航栏/窗口颜色由 main.js 的全局 mixin 在页面 onShow 时应用，
+			// 避免 App 启动阶段页面尚未创建导致 setNavigationBarColor 失败。
 		},
 		onShow: function() {
 			console.log('App Show')
