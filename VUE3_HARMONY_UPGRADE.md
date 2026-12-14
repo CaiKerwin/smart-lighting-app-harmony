@@ -94,7 +94,7 @@ H5 端接口路径仍是 `/api-cloud/center`，开发代理已迁移到 `vite.co
 | `vite.config.js` | H5 开发代理（Vite `rewrite`） |
 | `harmony-configs/entry/src/main/module.json5` | 鸿蒙定位、相机、网络权限 |
 | `harmony-configs/entry/src/main/resources/**/string.json` | 权限申请理由文案 |
-| `static/app-icon/*` | 鸿蒙自适应图标前景 / 背景、启动图标 |
+| `app-icon/*` | 鸿蒙自适应图标前景 / 背景、启动图标（项目根目录，不随 H5 静态资源发布） |
 | `VUE3_HARMONY_UPGRADE.md` | 本文档 |
 
 ## 5. 运行到鸿蒙
@@ -120,4 +120,5 @@ H5 端接口路径仍是 `/api-cloud/center`，开发代理已迁移到 `vite.co
 - 图表使用 renderjs + ECharts，鸿蒙 ArkWeb 已确认支持 renderjs；但图表交互、主题切换仍需在鸿蒙真机上做一次视觉回归。
 - `uniapp-echarts` 只使用了其 `UniCanvas` 适配层，未使用其 Vue 组件。
 - `vue-i18n` 使用 v9，是为了兼容 HBuilderX 内置的 9.1.9 runtime；后续可评估升级 v11，但需同步验证 HBuilderX 版本。
+- 本项目是 HBuilderX 工程，Vite 由 HBuilderX 5.39 内置（5.2.8）。**不要在项目里额外安装 Vite 8 等更高版本**，否则 `vite.config.js` 会报 `"vite" resolved to an ESM file` 并导致鸿蒙/H5 编译失败。如后续要改成 CLI 工程，请整体迁移并锁定与 uni-app 配套的 Vite/插件版本。
 - 本次验证以 H5 和鸿蒙资源编译为主，Android/iOS 原生包未在本次升级中重新回归。

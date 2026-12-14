@@ -61,12 +61,12 @@
 			/* 鸿蒙应用包名：必须与 AppGallery Connect 中创建的应用、发布证书完全一致 */
 			"bundleName": "com.amdm.smartlighting",
 			"icons": {
-				"foreground": "static/app-icon/foreground.png",
-				"background": "static/app-icon/background.png"
+				"foreground": "app-icon/foreground.png",
+				"background": "app-icon/background.png"
 			},
 			"splashScreens": {
 				"startWindowBackground": "#F8F8F8",
-				"startWindowIcon": "static/app-icon/start-icon.png"
+				"startWindowIcon": "app-icon/start-icon.png"
 			},
 			"modules": {
 				"uni-map": {
