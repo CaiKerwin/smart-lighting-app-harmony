@@ -71,9 +71,6 @@
 			"modules": {
 				"uni-map": {
 					"tencent": {
-						/* 鸿蒙端 map 组件 / getLocation / openLocation 只支持腾讯地图。
-						 * 发布前必须填入腾讯位置服务 WebService Key（域名白名单留空），
-						 * 否则地图页会显示鉴权失败、定位也可能不可用。 */
 						"key": ""
 					}
 				}
@@ -138,9 +135,9 @@
 		"devServer": {
 			"https": false,
 			"port": 9999
-			// 注意：Vue3/Vite 的代理写法与 Vue2 的 webpack 不同（pathRewrite → rewrite），
-			// 且 rewrite 需要函数，无法写在 JSON 里；代理已迁移到项目根目录 vite.config.js。
 		},
+		// 注意：Vue3/Vite 的代理写法与 Vue2 的 webpack 不同（pathRewrite → rewrite），
+		// 且 rewrite 需要函数，无法写在 JSON 里；代理已迁移到项目根目录 vite.config.js。
 		"template": ""
 	},
 	"fallbackLocale": "en"
